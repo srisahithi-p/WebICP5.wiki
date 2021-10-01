@@ -4,5 +4,4 @@ In this ICP, I created a web page combining both to-do and countdown timer. On t
 
 HTML, CSS, and typescript Codes to run:
 
-
-![html](https://drive.google.com/file/d/1GwCEGyF9GrQRJpCdOjHdXYwxwseW0jLD/view?usp=sharing)
+[Click here to view Screenshots of code](https://drive.google.com/drive/folders/17lxXMHrw92eqkF1k-9qBEI1mC8r-prfW?usp=sharing)
